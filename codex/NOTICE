@@ -1,0 +1,5 @@
+Status Bar adapts the create-statusline Python example from OpenAI Codex.
+The adaptation adds workspace, Git, context, and rate limit rendering.
+
+OpenAI Codex
+Copyright 2025 OpenAI
